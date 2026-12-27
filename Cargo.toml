@@ -1,0 +1,12 @@
+[package]
+name = "effect-handler-core"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Algebraic effect handlers with budget refusal and replayable trace certificates"
+repository = "https://github.com/SuperInstance/effect-handler-core"
+keywords = ["effects", "handlers", "budget", "deterministic", "agent-tooling"]
+categories = ["science", "algorithms"]
+
+[dependencies]
